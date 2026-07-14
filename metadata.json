@@ -1,0 +1,6 @@
+{
+  "name": "Liquid Calculator",
+  "description": "A professional, high-fidelity liquid glass style calculator with persistent history, mathematical settings, and responsive haptics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
